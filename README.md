@@ -1,28 +1,14 @@
-# 👋 ¡Hola, soy Germán Sánchez!
+# Germán Sánchez
 
-🚀 Apasionado por la informática, el desarrollo web y la sostenibilidad.  
-💻 Trabajo con **JavaScript, Python, Bash y Linux**.  
-🔧 Administrador de servidores Linux y creador de proyectos en la web.  
+Aplicaciones y ajustes para Linux y Android, nacidos del uso propio y publicados por si resultan útiles a otros. Fuera del teclado, lectura de filosofía y sociología, y compromiso frente al cambio climático y una barbarie sin retorno.
 
----
+## Proyectos
 
-## 🛠️ Tecnologías y herramientas
-- **Lenguajes:** JavaScript, Python, HTML/CSS, Bash  
-- **Frameworks & Tools:** Node.js, Electron, Express.js  
-- **Sistemas:** Ubuntu Server, Debian, Linux  
-- **Hardware & Electrónica:** Arduino, ESP8266, ESP32, Raspberry Pi, sensores y módulos IoT  
-- **Intereses:** Web apps, scripts de automatización, sostenibilidad  
+- [VisorMD](https://github.com/Zarrapo/visormd): visor y editor de Markdown para Linux.
+- [Cartes.app](https://github.com/Zarrapo/cartes-app): aplicación de escritorio para el mapa [cartes.app](https://cartes.app).
+- [ntfy Receiver](https://github.com/Zarrapo/ntfy-receiver): variante de ntfy para Android que permite ocultar los controles de publicación.
 
----
+## Propuestas a otros proyectos
 
-## 📌 Proyectos Destacados
-🔹 **[radio3-electron](https://github.com/Zarrapo/radio3-electron)** - App de escritorio con Electron  
-🔹 **[deepseek-electron](https://github.com/Zarrapo/deepseek-electron)** - App de escritorio con Electron  
-🔹 **[vsc-arduino-community-edition](https://github.com/Zarrapo/vsc-arduino-community-edition)** - Configuración VSC para Arduino  
-🔹 **scripts-linux** - Scripts útiles para servidores Linux  
-🔹 **eco-web** - Proyectos sobre sostenibilidad y medio ambiente  
-
----
-
-## 🌍 Conéctate conmigo
-📫 [Mi GitHub](https://github.com/Zarrapo) | 🌱 *Siempre aprendiendo*
+- [Silux](https://github.com/rcv11x/silux/pulls?q=author%3AZarrapo): desinstalación desde los ajustes y elección de la ubicación al crear el acceso directo.
+- [ntfy para Android](https://github.com/binwiederhier/ntfy-android/pulls?q=author%3AZarrapo): opción para ocultar los controles de publicación.
